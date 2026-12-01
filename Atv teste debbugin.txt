@@ -1,0 +1,246 @@
+– Java 21+
+Desafio 01 – Cálculo de média
+Problema: O programa deveria calcular a média de três notas, mas apresenta um resultado incorreto.
+public class Main {
+    public static void main(String[] args) {
+
+        double nota1 = 8.0;
+        double nota2 = 7.0;
+        double nota3 = 9.0;
+
+        double media = nota1 + nota2 + nota3 / 3;
+
+        System.out.println("Média: " + media);
+    }
+}
+
+
+Pergunta: Por que a média apresentada não é 8?
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Desafio 02 – Verificação de aprovação
+Problema: O sistema deve informar se o aluno foi aprovado, ficou em recuperação ou foi reprovado.
+public class Main {
+    public static void main(String[] args) {
+
+        double media = 6.5;
+
+        if (media >= 7) {
+            System.out.println("Aprovado");
+        } else if (media >= 5) {
+            System.out.println("Reprovado");
+        } else {
+            System.out.println("Recuperação");
+        }
+    }
+}
+
+
+Pergunta: As mensagens estão sendo exibidas corretamente para cada faixa de nota?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 03 – Desconto em uma compra
+Problema: Uma loja oferece 10% de desconto em compras acima de R$ 100.
+public class Main {
+    public static void main(String[] args) {
+
+        double valorCompra = 150.00;
+        double desconto = 10;
+
+        double valorFinal = valorCompra - desconto / 100;
+
+        System.out.println("Valor final: R$ " + valorFinal);
+    }
+}
+
+
+
+Pergunta: O desconto está sendo calculado como 10% do valor da compra?
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 04 – Percorrendo uma lista
+Problema: O sistema deve exibir todos os nomes cadastrados.
+import java.util.ArrayList;
+
+public class Main {
+    public static void main(String[] args) {
+
+        ArrayList<String> alunos = new ArrayList<>();
+
+        alunos.add("Ana");
+        alunos.add("Pedro");
+        alunos.add("Lucas");
+        alunos.add("Maria");
+
+        for (int i = 0; i <= alunos.size(); i++) {
+            System.out.println(alunos.get(i));
+        }
+    }
+}
+
+Pergunta: Por que o programa apresenta um erro durante a execução?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+ – Python
+Desafio 05 – Cálculo de idade
+Problema: O sistema deve calcular quantos anos uma pessoa tem.
+ano_atual = 2026ano_nascimento = 2000idade = ano_nascimento - ano_atualprint("Sua idade é:", idade)
+
+
+Pergunta: O resultado representa corretamente a idade da pessoa?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 06 – Verificação de senha
+Problema: O sistema deve permitir acesso somente quando a senha digitada for igual à senha cadastrada.
+senha_cadastrada = "python123"senha_digitada = "python123"if senha_digitada != senha_cadastrada:    print("Acesso permitido")else:    print("Senha incorreta")
+
+
+
+Pergunta: O sistema está validando corretamente a senha?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 07 – Soma dos números
+Problema: O programa deve somar todos os números de uma lista.
+numeros = [10, 20, 30, 40, 50]total = 0for numero in numeros:    total = numeroprint("Total:", total)
+
+
+Pergunta: Por que o resultado não corresponde à soma de todos os elementos?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 08 – Contagem de produtos
+Problema: O sistema deve contar quantos produtos custam mais de R$ 50.
+precos = [25, 60, 80, 40, 100, 35]quantidade = 0for preco in precos:    if preco > 50:        quantidade = quantidade + precoprint("Produtos acima de R$ 50:", quantidade)
+
+
+Pergunta: O programa está contando os produtos ou acumulando seus valores?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+  JavaScript
+Desafio 09 – Conversão de temperatura
+Problema: O sistema deve converter uma temperatura em Celsius para Fahrenheit.
+function converterTemperatura(celsius) {
+    return celsius + 32 * 9 / 5;
+}
+
+console.log(converterTemperatura(30));
+
+
+Pergunta: A fórmula matemática está sendo aplicada corretamente?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 10 – Validação de formulário
+Problema: O sistema deve verificar se o usuário preencheu o nome antes de continuar.
+function validarNome(nome) {
+
+    if (nome = "") {
+        return "Nome obrigatório";
+    }
+
+    return "Cadastro realizado!";
+}
+
+console.log(validarNome("Pedro"));
+
+Pergunta: O programa está comparando o conteúdo da variável ou atribuindo um novo valor?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 11 – Cálculo de frete
+Problema: Uma loja oferece frete grátis para compras acima de R$ 200. Nas demais compras, o frete custa R$ 20.
+function calcularFrete(valorCompra) {
+
+    let frete = 20;
+
+    if (valorCompra > 200) {
+        frete = 20;
+    } else {
+        frete = 0;
+    }
+
+    return valorCompra + frete;
+}
+
+console.log(calcularFrete(250));
+
+
+Pergunta: A condição e os valores do frete estão corretos?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 12 – Busca de usuário
+Problema: O sistema deve encontrar um usuário pelo nome.
+const usuarios = [
+    { id: 1, nome: "Ana" },
+    { id: 2, nome: "Pedro" },
+    { id: 3, nome: "Lucas" }
+];
+
+function buscarUsuario(nome) {
+
+    for (let i = 0; i <= usuarios.length; i++) {
+
+        if (usuarios[i].nome === nome) {
+            return usuarios[i];
+        }
+    }
+
+    return "Usuário não encontrado";
+}
+
+console.log(buscarUsuario("Lucas"));
+
+
+Pergunta: Por que a busca pode apresentar erro dependendo do nome pesquisado?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Esses desafios são um pouco mais próximos de situações encontradas em sistemas reais.
+Desafio 13 – Controle de estoque (Python)
+estoque = 10venda = 4estoque = estoque + vendaif estoque < 0:    print("Estoque insuficiente")else:    print("Venda realizada!")    print("Estoque atual:", estoque)
+
+
+
+Problema: O sistema deveria diminuir o estoque após uma venda.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 14 – Carrinho de compras (JavaScript)
+const carrinho = [
+    { produto: "Mouse", preco: 50 },
+    { produto: "Teclado", preco: 100 },
+    { produto: "Monitor", preco: 800 }
+];
+
+function calcularTotal(carrinho) {
+
+    let total = 0;
+
+    for (let item of carrinho) {
+        total = item.preco;
+    }
+
+    return total;
+}
+
+console.log("Total da compra:", calcularTotal(carrinho));
+
+
+Problema: O sistema deveria somar o preço de todos os produtos do carrinho.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Desafio 15 – Sistema de login (Java)
+public class Main {
+    public static void main(String[] args) {
+
+        String usuario = "admin";
+        String senha = "123456";
+
+        if (usuario == "admin" && senha == "123456") {
+            System.out.println("Login realizado!");
+        } else {
+            System.out.println("Usuário ou senha inválidos");
+        }
+    }
+}
+
+
+Problema: O sistema utiliza comparação inadequada para verificar o conteúdo de Strings em Java.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
