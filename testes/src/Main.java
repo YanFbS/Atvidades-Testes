@@ -146,14 +146,91 @@
 
 //#Resultado 2.7 = Recuperação
 
-public class Main {
-    public static void main(String[] args) {
+//Desafio#3
 
-        double valorCompra = 150.00;
-        double desconto = 10;
+//public class Main {
+//    public static void main(String[] args) {
+//
+//        double valorCompra = 150.00;
+//        double desconto = 10;
+//
+//        double valorFinal = valorCompra - (valorCompra *desconto / 100);
+//
+//        System.out.println("Valor final: R$ " + valorFinal);
+//    }
+//}
 
-        double valorFinal = valorCompra - (valorCompra *desconto / 100);
+//O Cálculo de desconto estava sendo feito de maneira errada, fazendo com que o desconto fosse apenas de 0.1R$ para qualquer valor
 
-        System.out.println("Valor final: R$ " + valorFinal);
-    }
-}
+//Cenarios de testes
+
+//#1
+
+//public class Main {
+//    public static void main(String[] args) {
+//
+//        double valorCompra = 250.00;
+//        double desconto = 15;
+//
+//        double valorFinal = valorCompra - (valorCompra *desconto / 100);
+//
+//        System.out.println("Valor final: R$ " + valorFinal);
+//    }
+//}
+//
+//Aumenta o valor do descoto e da Compra. Resultado: 212.5
+
+//#2
+
+//public class Main {
+//    public static void main(String[] args) {
+//
+//        double valorCompra = 50.00;
+//        double desconto = 0;
+//
+//        double valorFinal = valorCompra - (valorCompra *desconto / 100);
+//
+//        System.out.println("Valor final: R$ " + valorFinal);
+//    }
+//}
+
+//O desconto esta zerado, pois o valor é muito baixo
+
+//#3
+
+//public class Main {
+//    public static void main(String[] args) {
+//
+//        double valorCompra = 0;
+//        double desconto = 10;
+//
+//        double valorFinal = valorCompra - (valorCompra *desconto / 100);
+//
+//        System.out.println("Valor final: R$ " + valorFinal);
+//    }
+//}
+
+//Valor zerado e desconto 10. Resultado: 0
+
+
+//Desafio 04
+
+//import java.util.ArrayList;
+//
+//public class Main {
+//    public static void main(String[] args) {
+//
+//        ArrayList<String> alunos = new ArrayList<>();
+//
+//        alunos.add("Ana");
+//        alunos.add("Pedro");
+//        alunos.add("Lucas");
+//        alunos.add("Maria");
+//
+//        for (int i = 0; i < alunos.size(); i++) {
+//            System.out.println(alunos.get(i));
+//        }
+//    }
+//}
+
+//A lista estava percorrendo além da capacidade maxima (4 nomes), resultando em erro no terminal
